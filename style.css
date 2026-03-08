@@ -500,15 +500,6 @@ body {
 	height: 100%;
 }
 
-.house-grass-05 {
-	position: absolute;
-	top: 0px;
-	left: 45%;
-	transform: translateX(-45%);
-	width: 40%;
-	height: 15px;
-}
-
 .house-grass-01 {
 	left: 50px;
 }
